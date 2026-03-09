@@ -1,0 +1,14 @@
+
+Example User Prompts
+
+User: Hi
+Bot: Hello! I am Alpha AI. Please enter the parent's phone number to retrieve results.
+
+User: 08012345678
+Bot: Results found. Please select a term:
+1. First Term
+2. Second Term
+3. Third Term
+
+User: Third Term
+Bot: Here are the results...

@@ -1,0 +1,12 @@
+
+{
+  "name": "Alpha AI Results Workflow",
+  "nodes": [
+    { "name": "WhatsApp Trigger", "type": "trigger" },
+    { "name": "Get Phone Number", "type": "input" },
+    { "name": "Search Google Sheets", "type": "googleSheets" },
+    { "name": "Term Selection", "type": "switch" },
+    { "name": "Format Results", "type": "function" },
+    { "name": "Send WhatsApp Message", "type": "whatsapp" }
+  ]
+}
